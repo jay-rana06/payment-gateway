@@ -1,0 +1,2 @@
+import express from 'express';import User from '../models/User.js';import {protect,admin} from '../middleware/auth.js';
+const router=express.Router();router.use(protect);router.put('/profile',async(req,res)=>{const user=await User.findById(req.user._id);['name','mobile','address'].forEach(k=>{if(req.body[k]!==undefined)user[k]=req.body[k];});res.json(await user.save());});router.get('/',admin,async(_,res)=>res.json(await User.find().select('-password').sort('-createdAt')));export default router;

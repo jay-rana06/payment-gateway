@@ -1,0 +1,142 @@
+.cart-item {
+  align-items: flex-start;
+}
+
+.thumb {
+  flex: 0 0 120px;
+  height: 140px;
+}
+
+.thumb span {
+  display: grid;
+  height: 100%;
+  place-items: center;
+  color: #d76536;
+  font-size: 40px;
+}
+
+.cart-details {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.cart-details h3,
+.cart-details p {
+  margin: 0;
+}
+
+.cart-description {
+  line-height: 1.6;
+}
+
+.cart-unit-price,
+.cart-line-total {
+  font-size: 13px;
+}
+
+.cart-details label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.cart-item > .link {
+  align-self: center;
+}
+
+.payment-options {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 10px;
+  border-top: 1px solid #ccc;
+  padding-top: 18px;
+}
+
+.payment-options > .eyebrow {
+  margin-bottom: 2px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #c8c5bb;
+  padding: 12px 14px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.payment-option.selected {
+  border-color: #19201d;
+  background: #e9e6de;
+}
+
+.payment-option input {
+  accent-color: #19201d;
+}
+
+.payment-option span {
+  display: grid;
+  gap: 3px;
+}
+
+.payment-option small {
+  color: #65726a;
+  font-size: 12px;
+}
+
+.payment-note {
+  margin: 0;
+  color: #65726a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.delivery-fields {
+  display: grid;
+  gap: 12px;
+}
+
+.delivery-fields label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.delivery-fields input,
+.delivery-fields textarea {
+  width: 100%;
+  border: 1px solid #aaa;
+  background: transparent;
+  padding: 10px;
+  font: inherit;
+}
+
+.delivery-fields textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.payment-options .button {
+  grid-column: auto;
+  justify-self: start;
+}
+
+@media (max-width: 700px) {
+  .cart-item {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+  }
+
+  .thumb {
+    width: 90px;
+    height: 110px;
+  }
+
+  .cart-item > .link {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
